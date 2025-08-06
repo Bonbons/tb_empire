@@ -508,6 +508,13 @@ Vue.component('mission', {
 				toons: ['gl_kylo', 'kylo_ren_(unmasked)','sith_trooper','general_hux','young_lando_calrissian'],
 				video: "https://youtu.be/D691KlENDrQ?t=361&si=F3CxwDXavtcHleY_",
 				videosource: "bd"
+			},
+			{
+				id: 89,
+				name: 'Baylan with Hondo',
+				toons: ['baylanskoll','hondo_ohnaka','marrok', 'shinhati','cara_dune'],
+				video: "https://www.youtube.com/watch?v=nGdC_lCUXAo&t=285s",
+				videosource: "bd"
 			}
              
              
@@ -663,11 +670,10 @@ Vue.component('mission', {
 				'Wave 1: 125,000',
                 'Wave 2: 250,000'
 				],
-            preferredSquads: [75,76,85],//hondo
+            preferredSquads: [89,75,76,85],//hondo
 			dangerousEnemies: [41,43],
             reqs: [14],
 			}, 
-			
 			{
 			id: 5,
 			name: 'c6',
